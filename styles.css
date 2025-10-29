@@ -1,0 +1,21 @@
+   * {
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   }
+
+   .hero {
+       background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600') center/cover;
+       min-height: 600px;
+       color: white;
+   }
+
+   .service-card {
+       transition: transform 0.3s;
+   }
+
+   .service-card:hover {
+       transform: translateY(-10px);
+   }
+
+   .contact-section {
+       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+   }
